@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÉCLAT — 58th Floor · Waldorf Astoria Shanghai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__left">
+      <a href="#top" class="nav__logo">ÉCLAT</a>
+      <div class="lang-switcher" id="langSwitcher" aria-label="Language">
+        <button class="lang-btn active" data-lang="de">DE</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn lang-btn--cjk" data-lang="zh">中文</button>
+      </div>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#histoire" data-i18n="nav.histoire">L'Histoire</a></li>
+      <li><a href="#menu" data-i18n="nav.menu">Le Menu</a></li>
+      <li><a href="#equipe" data-i18n="nav.equipe">L'Équipe</a></li>
+      <li><a href="#reservation" class="nav__cta" data-i18n="nav.cta">Réserver</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <div class="hero__bg">
+      <img src="images/Restaurant space.png" alt="ÉCLAT Restaurant — 58. Etage" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow" data-i18n="hero.eyebrow">Waldorf Astoria Shanghai on the Bund · 58<sup>ème</sup> Étage</p>
+      <h1 class="hero__title">
+        <span class="hero__title--accent">É</span>CLAT
+      </h1>
+      <p class="hero__subtitle">Fine Dining · Franco-Asiatique</p>
+      <div class="hero__stars">
+        <span class="star">★</span><span class="star">★</span>
+        <span class="hero__stars-label">Michelin</span>
+      </div>
+      <a href="#reservation" class="btn btn--primary" data-i18n="hero.cta">Table réserver</a>
+    </div>
+    <div class="hero__scroll">
+      <span data-i18n="hero.scroll">Découvrir</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── HISTOIRE ─────────────────────────────────────────────────────── -->
+  <section class="histoire" id="histoire">
+    <div class="container">
+      <div class="histoire__inner">
+        <div class="histoire__text">
+          <p class="section-eyebrow" data-i18n="histoire.eyebrow">L'Histoire</p>
+          <h2 class="section-title" data-i18n-html="histoire.title">Zwischen Himmel<br />und Huangpu</h2>
+          <p class="histoire__body" data-i18n="histoire.body1">
+            Im 58. Stockwerk des Waldorf Astoria verschmelzen zwei Welten: die klassische Präzision der französischen Haute Cuisine und die Tiefe asiatischer Aromenkultur. Panoramafenster rahmen die Skyline Pudongs — die leuchtende Stadt ist das dritte Element jedes Abends.
+          </p>
+          <p class="histoire__body" data-i18n-html="histoire.body2">
+            Executive Chef Anton Voss, in Wien geboren und in Paris verfeinert, trägt seit 12 Jahren einen Michelin-Stern im Revers. Gemeinsam mit Head Chef Lin Wei, einem Sohn Shanghais, entsteht eine Sprache, die weder rein europäisch noch rein asiatisch ist — sondern schlicht <em>ÉCLAT</em>.
+          </p>
+          <div class="histoire__stats">
+            <div class="stat">
+              <span class="stat__num">2</span>
+              <span class="stat__label" data-i18n="histoire.stat1">Michelin-Sterne</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+              <span class="stat__num">58</span>
+              <span class="stat__label" data-i18n="histoire.stat2">Étage</span>
+            </div>
+            <div class="stat__divider"></div>
+            <div class="stat">
+              <span class="stat__num">800+</span>
+              <span class="stat__label" data-i18n="histoire.stat3">Weinpositionen</span>
+            </div>
+          </div>
+        </div>
+        <div class="histoire__image-col">
+          <div class="histoire__frame">
+            <img src="images/Gemini_Generated_Image_l2sjp4l2sjp4l2sj.png" alt="ÉCLAT — Atmosphäre" class="histoire__img" />
+            <div class="histoire__frame-border"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MENU ──────────────────────────────────────────────────────────── -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <p class="section-eyebrow" data-i18n="menu.eyebrow">La Carte</p>
+      <h2 class="section-title" data-i18n="menu.title">Menü ÉCLAT</h2>
+      <p class="menu__prix" data-i18n="menu.prix">Prix Fixe · ¥2,800 – ¥4,500 p.P. · Weinbegleitung auf Anfrage</p>
+    </div>
+
+    <div class="container">
+      <div class="menu-category">
+        <span class="menu-category__label">Amuse-Bouche</span>
+        <div class="menu-category__line"></div>
+      </div>
+      <div class="menu-item menu-item--inline">
+        <p class="menu-item__name">Kaviar-Macaron</p>
+        <p class="menu-item__desc" data-i18n="menu.amuse.desc">Crème fraîche · Dill — zur Begrüßung, inklusive</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="menu-category">
+        <span class="menu-category__label">Entrées</span>
+        <div class="menu-category__line"></div>
+      </div>
+    </div>
+    <div class="dish-grid">
+      <div class="dish-card">
+        <div class="dish-card__img-wrap">
+          <img src="images/Kürbiscremesuppe.png" alt="Kürbisvelouté" class="dish-photo" />
+          <div class="dish-card__shine"></div>
+        </div>
+        <div class="dish-card__body">
+          <p class="dish-card__course" data-i18n="menu.entree.label">Entrée I</p>
+          <h3 class="dish-card__name" data-i18n="menu.entree1.name">Kürbisvelouté</h3>
+          <p class="dish-card__desc" data-i18n="menu.entree1.desc">Pepitakerne · Schnittlauch · Ingwerschaum</p>
+        </div>
+      </div>
+      <div class="dish-card">
+        <div class="dish-card__img-wrap">
+          <img src="images/Lavakuchen.png" alt="Schokoladen-Fondant" class="dish-photo" />
+          <div class="dish-card__shine"></div>
+        </div>
+        <div class="dish-card__body">
+          <p class="dish-card__course" data-i18n="menu.dessert.label">Dessert</p>
+          <h3 class="dish-card__name" data-i18n="menu.fondant.name">Schokoladen-Fondant</h3>
+          <p class="dish-card__desc" data-i18n="menu.fondant.desc">Himbeer-Compote · Essbare Blüten · Vanilleeis</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="menu-category">
+        <span class="menu-category__label">Plats Principaux</span>
+        <div class="menu-category__line"></div>
+      </div>
+      <div class="menu-items-list">
+        <div class="menu-item">
+          <div class="menu-item__left">
+            <h3 class="menu-item__name">Wagyu A5 Filet</h3>
+            <p class="menu-item__desc" data-i18n="menu.wagyu.desc">Périgord-Trüffel-Jus · Pommes Soufflées</p>
+          </div>
+          <span class="menu-item__tag" data-i18n="menu.tag.signature">Signature</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__left">
+            <h3 class="menu-item__name" data-i18n="menu.turbot.name">Atlantik-Steinbutt</h3>
+            <p class="menu-item__desc" data-i18n="menu.turbot.desc">Beurre blanc · Karamellisierter Fenchel</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__left">
+            <h3 class="menu-item__name">Jakobsmuschel-Carpaccio</h3>
+            <p class="menu-item__desc" data-i18n="menu.scallop.desc">Yuzu-Vinaigrette · Schwarzer Trüffel</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="menu-category">
+        <span class="menu-category__label">Desserts</span>
+        <div class="menu-category__line"></div>
+      </div>
+      <div class="menu-items-list">
+        <div class="menu-item">
+          <div class="menu-item__left">
+            <h3 class="menu-item__name" data-i18n="menu.fondant.name">Schokoladen-Fondant</h3>
+            <p class="menu-item__desc" data-i18n="menu.fondant.desc">Himbeer-Compote · Essbare Blüten · Vanilleeis</p>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__left">
+            <h3 class="menu-item__name" data-i18n="menu.sesame.name">Schwarzer Sesam Panna Cotta</h3>
+            <p class="menu-item__desc" data-i18n="menu.sesame.desc">Litchi-Sorbet — Asiatische Interpretation</p>
+          </div>
+          <span class="menu-item__tag" data-i18n="menu.tag.chef">Chef's Choice</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SIGNATURE BANNER ──────────────────────────────────────────────── -->
+  <section class="signature-banner">
+    <div class="signature-banner__bg">
+      <img src="images/Meeresfrüchteturm.png" alt="Les Fruits de Mer — Signature Platter" class="signature-banner__img" />
+      <div class="signature-banner__overlay"></div>
+    </div>
+    <div class="signature-banner__content">
+      <p class="section-eyebrow section-eyebrow--light">Signature</p>
+      <h2 class="signature-banner__title">Les Fruits de Mer</h2>
+      <p class="signature-banner__desc" data-i18n-html="signature.desc">
+        Austern auf Eis · Königskrabbenbeine · Gambas<br />
+        Tintenfisch · Thunfisch-Tatar
+      </p>
+      <p class="signature-banner__note" data-i18n="signature.note">Sharing Platter · für den Tisch</p>
+    </div>
+  </section>
+
+  <!-- ─── EQUIPE ────────────────────────────────────────────────────────── -->
+  <section class="equipe" id="equipe">
+    <div class="container">
+      <p class="section-eyebrow" data-i18n="equipe.eyebrow">L'Équipe</p>
+      <h2 class="section-title" data-i18n="equipe.title">Das Küchenteam</h2>
+      <p class="equipe__intro" data-i18n="equipe.intro">Fünf Köche. Fünf Städte. Eine Sprache.</p>
+    </div>
+    <div class="container">
+      <div class="team-grid">
+
+        <div class="team-card team-card--featured">
+          <div class="team-card__role" data-i18n="equipe.bauer.role">Executive Chef · 2 Michelin-Sterne</div>
+          <h3 class="team-card__name">Chef Anton Voss</h3>
+          <p class="team-card__origin">Wien → Paris → Shanghai</p>
+          <p class="team-card__bio" data-i18n="equipe.bauer.bio">Österreicher, ausgebildet in Paris, 12 Jahre Michelin-Erfahrung. Versteht Sauce als Skulptur.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__role" data-i18n="equipe.lin.role">Head Chef</div>
+          <h3 class="team-card__name">Chef Lin Wei</h3>
+          <p class="team-card__origin">Shanghai</p>
+          <p class="team-card__bio" data-i18n="equipe.lin.bio">Spezialist für franco-asiatische Fusion. Bringt die Tiefe der Shanghaiküche in europäische Technik.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__role" data-i18n="equipe.amelie.role">Sous Chef</div>
+          <h3 class="team-card__name">Chef Amélie Renard</h3>
+          <p class="team-card__origin">Paris</p>
+          <p class="team-card__bio" data-i18n="equipe.amelie.bio">Pastry & Fine Dining. Ihre Desserts erzählen Geschichten aus Textur und Temperatur.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__role" data-i18n="equipe.kenji.role">Sous Chef</div>
+          <h3 class="team-card__name">Chef Kenji Mori</h3>
+          <p class="team-card__origin">Tokyo</p>
+          <p class="team-card__bio" data-i18n="equipe.kenji.bio">Meister von Seafood & Fermentation. Jede Zutat wird auf ihre essbare Seele reduziert.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-card__role" data-i18n="equipe.sofia.role">Pâtissier</div>
+          <h3 class="team-card__name">Chef Sofia Marchetti</h3>
+          <p class="team-card__origin">Florenz</p>
+          <p class="team-card__bio" data-i18n="equipe.sofia.bio">Desserts & Petits Fours. Ihre Kreationen sind das letzte Wort — und das lauteste.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RESERVATION ───────────────────────────────────────────────────── -->
+  <section class="reservation" id="reservation">
+    <div class="reservation__bg">
+      <img src="images/Restaurant space.png" alt="" class="reservation__bg-img" aria-hidden="true" />
+      <div class="reservation__overlay"></div>
+    </div>
+    <div class="container reservation__inner">
+      <div class="reservation__text">
+        <p class="section-eyebrow section-eyebrow--light" data-i18n="res.eyebrow">Réservation</p>
+        <h2 class="reservation__title" data-i18n-html="res.title">Ihren Abend<br />gestalten</h2>
+        <p class="reservation__desc" data-i18n="res.desc">
+          Jeder Tisch im ÉCLAT erzählt eine andere Geschichte. Ob Heiratsantrag mit Skyline-Blick, stilles Geschäftsdinner oder ein Geburtstag, der sich anfühlt wie ein Film — wir richten uns nach Ihrem Anlass.
+        </p>
+        <ul class="reservation__details">
+          <li>
+            <span class="reservation__detail-label" data-i18n="res.hours.label">Öffnungszeiten</span>
+            <span data-i18n="res.hours.value">Di – Sa · 18:00 – 23:30</span>
+          </li>
+          <li>
+            <span class="reservation__detail-label" data-i18n="res.address.label">Adresse</span>
+            <span data-i18n="res.address.value">2 Zhongshan East 1st Road, 58F · Shanghai</span>
+          </li>
+          <li>
+            <span class="reservation__detail-label" data-i18n="res.phone.label">Telefon</span>
+            <span>+86 21 6322 9988</span>
+          </li>
+        </ul>
+      </div>
+      <div class="reservation__form-wrap">
+        <form class="reservation__form" id="reservationForm">
+          <h3 class="reservation__form-title" data-i18n="res.form.title">Tisch reservieren</h3>
+
+          <div class="form-group">
+            <label class="form-label" for="occasion" data-i18n="res.form.occasion">Anlass</label>
+            <select class="form-input form-select" id="occasion" name="occasion">
+              <option value="" data-i18n-opt="res.form.occasion.placeholder">Bitte wählen…</option>
+              <option value="dinner" data-i18n-opt="res.form.occ.dinner">Dinner</option>
+              <option value="proposal" data-i18n-opt="res.form.occ.proposal">Proposal ♡</option>
+              <option value="birthday" data-i18n-opt="res.form.occ.birthday">Geburtstag</option>
+              <option value="business" data-i18n-opt="res.form.occ.business">Business Dinner</option>
+              <option value="anniversary" data-i18n-opt="res.form.occ.anniversary">Jubiläum</option>
+              <option value="private" data-i18n-opt="res.form.occ.private">Private Event</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="date" data-i18n="res.form.date">Datum</label>
+              <input class="form-input" type="date" id="date" name="date" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="time" data-i18n="res.form.time">Uhrzeit</label>
+              <select class="form-input form-select" id="time" name="time">
+                <option value="" data-i18n-opt="res.form.time.placeholder">— Uhrzeit —</option>
+                <option>18:00</option><option>18:30</option><option>19:00</option>
+                <option>19:30</option><option>20:00</option><option>20:30</option>
+                <option>21:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="guests" data-i18n="res.form.guests">Gäste</label>
+              <select class="form-input form-select" id="guests" name="guests">
+                <option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option>
+                <option value="7+" data-i18n-opt="res.form.guests.private">7+ (Private Dining)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="name" data-i18n="res.form.name">Name</label>
+              <input class="form-input" type="text" id="name" name="name" data-i18n-placeholder="res.form.name.ph" placeholder="Ihr Name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email" data-i18n="res.form.email">E-Mail</label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="ihre@email.com" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="notes" data-i18n="res.form.notes">Besondere Wünsche</label>
+            <textarea class="form-input form-textarea" id="notes" name="notes" data-i18n-placeholder="res.form.notes.ph" placeholder="Allergien, Sitzplatz-Präferenz, Überraschungen…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" data-i18n="res.form.submit">Anfrage senden</button>
+          <p class="reservation__form-note" data-i18n="res.form.note">Sie erhalten eine Bestätigung innerhalb von 2 Stunden.</p>
+        </form>
+        <div class="reservation__success" id="reservationSuccess" hidden>
+          <div class="reservation__success-icon">✦</div>
+          <h3 data-i18n="res.success.title">Merci.</h3>
+          <p data-i18n="res.success.body">Ihre Anfrage wurde übermittelt. Wir melden uns in Kürze — und freuen uns auf Ihren Abend.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">ÉCLAT</p>
+        <p class="footer__tagline">Fine Dining · Franco-Asiatique</p>
+        <p class="footer__address" data-i18n-html="footer.address">
+          Waldorf Astoria Shanghai on the Bund<br />2 Zhongshan East 1st Road, 58F<br />Shanghai, China
+        </p>
+      </div>
+      <div class="footer__links-col">
+        <p class="footer__col-title" data-i18n="footer.col1">Restaurant</p>
+        <ul>
+          <li><a href="#histoire" data-i18n="nav.histoire">L'Histoire</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Le Menu</a></li>
+          <li><a href="#equipe" data-i18n="nav.equipe">L'Équipe</a></li>
+          <li><a href="#reservation" data-i18n="nav.cta">Réserver</a></li>
+        </ul>
+      </div>
+      <div class="footer__links-col">
+        <p class="footer__col-title" data-i18n="footer.col2">Erlebnisse</p>
+        <ul>
+          <li><a href="#" data-i18n="footer.private">Private Dining</a></li>
+          <li><a href="#" data-i18n="footer.wine">Wine Cellar</a></li>
+          <li><a href="#" data-i18n="footer.journal">Journal</a></li>
+          <li><a href="#" data-i18n="footer.gift">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <p class="footer__col-title" data-i18n="footer.contact">Kontakt</p>
+        <p>+86 21 6322 9988</p>
+        <p>reservation@eclat-shanghai.com</p>
+        <p class="footer__hours" data-i18n="res.hours.value">Di – Sa · 18:00 – 23:30</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p data-i18n="footer.copy">© 2026 ÉCLAT · Waldorf Astoria Shanghai</p>
+      <p class="footer__michelin" data-i18n="footer.michelin">★★ Michelin · Angestrebt: ★★★</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
