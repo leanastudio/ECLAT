@@ -41,7 +41,7 @@
       <div class="hero__overlay"></div>
     </div>
     <div class="hero__content">
-      <p class="hero__eyebrow" data-i18n="hero.eyebrow">Waldorf Astoria Shanghai on the Bund · 58<sup>ème</sup> Étage</p>
+      <p class="hero__eyebrow" data-i18n="hero.eyebrow">Waldorf Astoria Shanghai on the Bund · 58ème Étage</p>
       <h1 class="hero__title">
         <span class="hero__title--accent">É</span>CLAT
       </h1>
@@ -106,96 +106,119 @@
       <p class="menu__prix" data-i18n="menu.prix">Prix Fixe · ¥2,800 – ¥4,500 p.P. · Weinbegleitung auf Anfrage</p>
     </div>
 
-    <div class="container">
-      <div class="menu-category">
-        <span class="menu-category__label">Amuse-Bouche</span>
-        <div class="menu-category__line"></div>
-      </div>
-      <div class="menu-item menu-item--inline">
-        <p class="menu-item__name">Kaviar-Macaron</p>
-        <p class="menu-item__desc" data-i18n="menu.amuse.desc">Crème fraîche · Dill — zur Begrüßung, inklusive</p>
-      </div>
-    </div>
+    <div class="container menu__courses">
 
-    <div class="container">
-      <div class="menu-category">
-        <span class="menu-category__label">Entrées</span>
-        <div class="menu-category__line"></div>
-      </div>
-    </div>
-    <div class="dish-grid">
-      <div class="dish-card">
-        <div class="dish-card__img-wrap">
-          <img src="images/Kürbiscremesuppe.png" alt="Kürbisvelouté" class="dish-photo" />
-          <div class="dish-card__shine"></div>
+      <!-- Amuse-Bouche -->
+      <div class="course">
+        <div class="course__header">
+          <div class="course__line"></div>
+          <span class="course__name">Amuse-Bouche</span>
+          <div class="course__line"></div>
         </div>
-        <div class="dish-card__body">
-          <p class="dish-card__course" data-i18n="menu.entree.label">Entrée I</p>
-          <h3 class="dish-card__name" data-i18n="menu.entree1.name">Kürbisvelouté</h3>
-          <p class="dish-card__desc" data-i18n="menu.entree1.desc">Pepitakerne · Schnittlauch · Ingwerschaum</p>
+        <div class="course__amuse">
+          <h3 class="course__dish-name">Kaviar-Macaron</h3>
+          <p class="course__dish-desc" data-i18n="menu.amuse.desc">Crème fraîche · Dill · zur Begrüßung, inklusive</p>
         </div>
       </div>
-      <div class="dish-card">
-        <div class="dish-card__img-wrap">
-          <img src="images/Lavakuchen.png" alt="Schokoladen-Fondant" class="dish-photo" />
-          <div class="dish-card__shine"></div>
-        </div>
-        <div class="dish-card__body">
-          <p class="dish-card__course" data-i18n="menu.dessert.label">Dessert</p>
-          <h3 class="dish-card__name" data-i18n="menu.fondant.name">Schokoladen-Fondant</h3>
-          <p class="dish-card__desc" data-i18n="menu.fondant.desc">Himbeer-Compote · Essbare Blüten · Vanilleeis</p>
-        </div>
-      </div>
-    </div>
 
-    <div class="container">
-      <div class="menu-category">
-        <span class="menu-category__label">Plats Principaux</span>
-        <div class="menu-category__line"></div>
+      <!-- Entrées -->
+      <div class="course">
+        <div class="course__header">
+          <div class="course__line"></div>
+          <span class="course__name">Entrées</span>
+          <div class="course__line"></div>
+        </div>
+        <div class="course__body">
+          <div class="course__feature">
+            <div class="course__feature-img-wrap">
+              <img src="images/Kürbiscremesuppe.png" alt="Kürbisvelouté" class="course__feature-img" />
+            </div>
+            <div class="course__feature-text">
+              <span class="course__dish-badge" data-i18n="menu.entree.label">Entrée I</span>
+              <h3 class="course__dish-name">Kürbisvelouté</h3>
+              <p class="course__dish-desc" data-i18n="menu.entree1.desc">Pepitakerne · Schnittlauch · Ingwerschaum</p>
+            </div>
+          </div>
+          <div class="course__list">
+            <div class="course__row">
+              <div>
+                <span class="course__dish-badge" data-i18n="menu.entree.label2">Entrée II</span>
+                <h3 class="course__dish-name">Foie Gras Terrine</h3>
+                <p class="course__dish-desc" data-i18n="menu.foie.desc">Brioche · Feigenconfit · Sauternes-Gelee</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="menu-items-list">
-        <div class="menu-item">
-          <div class="menu-item__left">
-            <h3 class="menu-item__name">Wagyu A5 Filet</h3>
-            <p class="menu-item__desc" data-i18n="menu.wagyu.desc">Périgord-Trüffel-Jus · Pommes Soufflées</p>
-          </div>
-          <span class="menu-item__tag" data-i18n="menu.tag.signature">Signature</span>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item__left">
-            <h3 class="menu-item__name" data-i18n="menu.turbot.name">Atlantik-Steinbutt</h3>
-            <p class="menu-item__desc" data-i18n="menu.turbot.desc">Beurre blanc · Karamellisierter Fenchel</p>
-          </div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item__left">
-            <h3 class="menu-item__name">Jakobsmuschel-Carpaccio</h3>
-            <p class="menu-item__desc" data-i18n="menu.scallop.desc">Yuzu-Vinaigrette · Schwarzer Trüffel</p>
-          </div>
-        </div>
-      </div>
-    </div>
 
-    <div class="container">
-      <div class="menu-category">
-        <span class="menu-category__label">Desserts</span>
-        <div class="menu-category__line"></div>
-      </div>
-      <div class="menu-items-list">
-        <div class="menu-item">
-          <div class="menu-item__left">
-            <h3 class="menu-item__name" data-i18n="menu.fondant.name">Schokoladen-Fondant</h3>
-            <p class="menu-item__desc" data-i18n="menu.fondant.desc">Himbeer-Compote · Essbare Blüten · Vanilleeis</p>
+      <!-- Plats Principaux -->
+      <div class="course">
+        <div class="course__header">
+          <div class="course__line"></div>
+          <span class="course__name">Plats Principaux</span>
+          <div class="course__line"></div>
+        </div>
+        <div class="course__list course__list--full">
+          <div class="course__row">
+            <div>
+              <h3 class="course__dish-name">Wagyu A5 Filet</h3>
+              <p class="course__dish-desc" data-i18n="menu.wagyu.desc">Périgord-Trüffel-Jus · Pommes Soufflées</p>
+            </div>
+            <span class="course__tag" data-i18n="menu.tag.signature">Signature</span>
+          </div>
+          <div class="course__row">
+            <div>
+              <h3 class="course__dish-name" data-i18n="menu.turbot.name">Atlantik-Steinbutt</h3>
+              <p class="course__dish-desc" data-i18n="menu.turbot.desc">Beurre blanc · Karamellisierter Fenchel</p>
+            </div>
+          </div>
+          <div class="course__row">
+            <div>
+              <h3 class="course__dish-name">Jakobsmuschel-Carpaccio</h3>
+              <p class="course__dish-desc" data-i18n="menu.scallop.desc">Yuzu-Vinaigrette · Schwarzer Trüffel</p>
+            </div>
           </div>
         </div>
-        <div class="menu-item">
-          <div class="menu-item__left">
-            <h3 class="menu-item__name" data-i18n="menu.sesame.name">Schwarzer Sesam Panna Cotta</h3>
-            <p class="menu-item__desc" data-i18n="menu.sesame.desc">Litchi-Sorbet — Asiatische Interpretation</p>
+      </div>
+
+      <!-- Desserts -->
+      <div class="course">
+        <div class="course__header">
+          <div class="course__line"></div>
+          <span class="course__name">Desserts</span>
+          <div class="course__line"></div>
+        </div>
+        <div class="course__body course__body--reverse">
+          <div class="course__list">
+            <div class="course__row">
+              <div>
+                <h3 class="course__dish-name" data-i18n="menu.fondant.name">Schokoladen-Fondant</h3>
+                <p class="course__dish-desc" data-i18n="menu.fondant.desc">Himbeer-Compote · Essbare Blüten · Vanilleeis</p>
+              </div>
+            </div>
+            <div class="course__row">
+              <div>
+                <h3 class="course__dish-name" data-i18n="menu.sesame.name">Schwarzer Sesam Panna Cotta</h3>
+                <p class="course__dish-desc" data-i18n="menu.sesame.desc">Litchi-Sorbet · Asiatische Interpretation</p>
+              </div>
+              <span class="course__tag" data-i18n="menu.tag.chef">Chef's Choice</span>
+            </div>
+            <div class="course__row">
+              <div>
+                <h3 class="course__dish-name">Mignardises</h3>
+                <p class="course__dish-desc" data-i18n="menu.mignardises.desc">Petits Fours de saison · zum Abschluss, inklusive</p>
+              </div>
+            </div>
           </div>
-          <span class="menu-item__tag" data-i18n="menu.tag.chef">Chef's Choice</span>
+          <div class="course__feature">
+            <div class="course__feature-img-wrap">
+              <img src="images/Lavakuchen.png" alt="Schokoladen-Fondant" class="course__feature-img" />
+            </div>
+            <div class="course__feature-text course__feature-text--hidden"></div>
+          </div>
         </div>
       </div>
+
     </div>
   </section>
 

@@ -6,7 +6,7 @@ const translations = {
     'nav.equipe':     "L'Équipe",
     'nav.cta':        'Réserver',
 
-    'hero.eyebrow':   'Waldorf Astoria Shanghai on the Bund · 58<sup>ème</sup> Étage',
+    'hero.eyebrow':   'Waldorf Astoria Shanghai on the Bund · 58ème Étage',
     'hero.cta':       'Table réserver',
     'hero.scroll':    'Découvrir',
 
@@ -104,7 +104,7 @@ const translations = {
     'nav.equipe':     'The Team',
     'nav.cta':        'Reserve',
 
-    'hero.eyebrow':   'Waldorf Astoria Shanghai on the Bund · 58<sup>th</sup> Floor',
+    'hero.eyebrow':   'Waldorf Astoria Shanghai on the Bund · 58th Floor',
     'hero.cta':       'Reserve a Table',
     'hero.scroll':    'Discover',
 
